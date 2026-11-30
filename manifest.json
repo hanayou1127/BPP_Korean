@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.5.1-ko.1",
+  "version": "6.5.1-ko.2",
   "bppVersion": "6.5.1.prod",
-  "notes": "공식 BazaarPlusPlus 6.5.1 기반, BPP 계정 연동 안내 번역",
+  "notes": "스킨 도감 기능 추가(우측 상단 카드 아이콘, F11)",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.1/BazaarPlusPlusKorean_v6.5.1-ko.1.zip",
-  "packageSha256": "7629c1eaa9f540cf58176b839277f748ba8e210bfbce8b3748ca7d08b20ad849",
-  "packageSize": 16722415,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2/BazaarPlusPlusKorean_v6.5.1-ko.2.zip",
+  "packageSha256": "d7e0ba04fa25c515baadb516005e4f16c627c344861877fde9bd8cf45cd61193",
+  "packageSize": 16825227,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -149,6 +149,11 @@
       "size": 9728
     },
     {
+      "path": "BepInEx/plugins/BazaarCollectionBook.dll",
+      "sha256": "a051218d6126069c7ce84c2bda4bbce4a93f27fbf329d3274d75f30a97f3c49a",
+      "size": 232448
+    },
+    {
       "path": "BepInEx/plugins/BazaarItemLock.dll",
       "sha256": "021232b90bd21764b145fd82ee6751992b38e16adfd033c5684ec316dec1c5e8",
       "size": 27136
@@ -160,8 +165,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoFontStyle.dll",
-      "sha256": "6368287d8ad5138ffae0072d033a60ad69e9d4e34726228ac5e21c0fc9bb4db8",
-      "size": 65536
+      "sha256": "f96c7d49542c4cbff1944f08b0bf0cf396fc53c8792a6d05fa89dd6960e25555",
+      "size": 66560
     },
     {
       "path": "BepInEx/plugins/BazaarKoGameText.dll",
@@ -175,13 +180,13 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoUpdate.dll",
-      "sha256": "264661d70401592fa1d686f78bc7718b16a214a84a111489de79cac8dd202277",
-      "size": 66048
+      "sha256": "c806cc067bb70405463b38660c45439ce412de8f249eeaeb4ebe883fda9ad415",
+      "size": 67072
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "18ad0a4aa9b3b49ac018c733af6f0aefc97dec14447e7f150566fa406e552e97",
-      "size": 316
+      "sha256": "6c73a886b8854e0212d2581254e674622e8ff547ebf701304a10de6fde82f03a",
+      "size": 266
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -235,8 +240,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarTagTools.dll",
-      "sha256": "3a4775d428529a30818398517241036ed2a8dbe0df4eeef1b7e6bc3d8e2d56d2",
-      "size": 105472
+      "sha256": "9b0623a0806eecc6535c63970015f91a0c5108abc44f8395b0f9d673da1b065e",
+      "size": 106496
     },
     {
       "path": "BepInEx/plugins/BazaarVolumeBoost.dll",
@@ -330,8 +335,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "07c2df33059e53ecd8e479fc7ca08716b59341efdaec60f10983206805b6ed15",
-      "size": 47402
+      "sha256": "e4260b0ee5c1fa8c849b492fe829b81072956fe4fe662c6e1ea03e155f9021b4",
+      "size": 49970
     }
   ]
 }
