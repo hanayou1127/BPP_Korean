@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.5.1-ko.2",
+  "version": "6.5.1-ko.2.1",
   "bppVersion": "6.5.1.prod",
-  "notes": "스킨 도감 기능 추가(우측 상단 카드 아이콘, F11)",
+  "notes": "로딩 화면·알림 등 영어로 나오던 게임 문구 한글화",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2/BazaarPlusPlusKorean_v6.5.1-ko.2.zip",
-  "packageSha256": "d7e0ba04fa25c515baadb516005e4f16c627c344861877fde9bd8cf45cd61193",
-  "packageSize": 16825227,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.1/BazaarPlusPlusKorean_v6.5.1-ko.2.1.zip",
+  "packageSha256": "dac377d41d64ff6840b704d1fb637853556206a8b5f26a06ba09ba9323615e4e",
+  "packageSize": 16834948,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -170,8 +170,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoGameText.dll",
-      "sha256": "d17e648042354969778c8b4d98f4dbff134f5ef00a387ab59923cbe58939143b",
-      "size": 51712
+      "sha256": "eafcc4205d7e3e02fa6219589548fee53058d2ccd3335bf01449b09aa16238d5",
+      "size": 71168
     },
     {
       "path": "BepInEx/plugins/BazaarKoKeybinds.dll",
@@ -185,8 +185,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "6c73a886b8854e0212d2581254e674622e8ff547ebf701304a10de6fde82f03a",
-      "size": 266
+      "sha256": "66344c1f317ed2c99fd287d2f3ee3fcb87846e5c6d6aa161795966aa7fbcda34",
+      "size": 262
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -335,8 +335,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "e4260b0ee5c1fa8c849b492fe829b81072956fe4fe662c6e1ea03e155f9021b4",
-      "size": 49970
+      "sha256": "9c83f058e515478c0b8c086ba6ecfc4e412cceccf1e68c62760c04c2be18933e",
+      "size": 50161
     }
   ]
 }
