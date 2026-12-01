@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.5.1-ko.2.1",
+  "version": "6.5.1-ko.2.2",
   "bppVersion": "6.5.1.prod",
-  "notes": "로딩 화면·알림 등 영어로 나오던 게임 문구 한글화",
+  "notes": "도감 버튼 클릭 오류, 퀘스트 알림창이 정보를 가리는 버그 수정",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.1/BazaarPlusPlusKorean_v6.5.1-ko.2.1.zip",
-  "packageSha256": "dac377d41d64ff6840b704d1fb637853556206a8b5f26a06ba09ba9323615e4e",
-  "packageSize": 16834948,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.2/BazaarPlusPlusKorean_v6.5.1-ko.2.2.zip",
+  "packageSha256": "0100b6f2b1f541f3ab40bd47f4b1ac57389b4923c885b5bb7966148cafefc43d",
+  "packageSize": 16853957,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -150,8 +150,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarCollectionBook.dll",
-      "sha256": "a051218d6126069c7ce84c2bda4bbce4a93f27fbf329d3274d75f30a97f3c49a",
-      "size": 232448
+      "sha256": "5cfd2c3ec946017056012b843318bd533f1009f723b07482ea45146f6a6e6e0e",
+      "size": 236544
     },
     {
       "path": "BepInEx/plugins/BazaarItemLock.dll",
@@ -185,8 +185,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "66344c1f317ed2c99fd287d2f3ee3fcb87846e5c6d6aa161795966aa7fbcda34",
-      "size": 262
+      "sha256": "5e7faac1613fbc0954b6ceeb2c9c2b5490626f9d0de7f9c58f752489f84edc5f",
+      "size": 283
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -230,8 +230,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarQuestGuide.dll",
-      "sha256": "84d6fee4839cf9a458d575e42d5a1de74b47766bee1f9d80b6faecf54650eeb2",
-      "size": 88576
+      "sha256": "0315b3dba4829b041dfdd4399f1340ee81eee4ca291344f314096c7770a0e214",
+      "size": 130048
     },
     {
       "path": "BepInEx/plugins/BazaarSpeechBubble.dll",
@@ -335,8 +335,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "9c83f058e515478c0b8c086ba6ecfc4e412cceccf1e68c62760c04c2be18933e",
-      "size": 50161
+      "sha256": "c1621eb26052131e1dabc33c974e248cade44e553f500739fae4bab893925e9c",
+      "size": 50291
     }
   ]
 }
