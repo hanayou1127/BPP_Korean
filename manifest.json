@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.5.1-ko.2.2",
+  "version": "6.5.1-ko.2.3",
   "bppVersion": "6.5.1.prod",
-  "notes": "도감 버튼 클릭 오류, 퀘스트 알림창이 정보를 가리는 버그 수정",
+  "notes": "대화 아이콘 일러스트의 위치를 수정했습니다.",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.2/BazaarPlusPlusKorean_v6.5.1-ko.2.2.zip",
-  "packageSha256": "0100b6f2b1f541f3ab40bd47f4b1ac57389b4923c885b5bb7966148cafefc43d",
-  "packageSize": 16853957,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.3/BazaarPlusPlusKorean_v6.5.1-ko.2.3.zip",
+  "packageSha256": "9d0d50f84d69ed2f52ceabfc0f517f0139b075801f08fc85bb90ce7acfdc8782",
+  "packageSize": 16858859,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -185,8 +185,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "5e7faac1613fbc0954b6ceeb2c9c2b5490626f9d0de7f9c58f752489f84edc5f",
-      "size": 283
+      "sha256": "9610ea08a77563639ae081c4462b6b95ced0497503fc80bafe3687d5302c90f7",
+      "size": 214
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -230,8 +230,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarQuestGuide.dll",
-      "sha256": "0315b3dba4829b041dfdd4399f1340ee81eee4ca291344f314096c7770a0e214",
-      "size": 130048
+      "sha256": "61c20bec4d5ec0b3170294a5083421188cd61b48f5a5e487a51f2dc22f7d6319",
+      "size": 147968
     },
     {
       "path": "BepInEx/plugins/BazaarSpeechBubble.dll",
@@ -335,8 +335,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "c1621eb26052131e1dabc33c974e248cade44e553f500739fae4bab893925e9c",
-      "size": 50291
+      "sha256": "9deb86842606fe2d1e44fab11a2695543cd4818b0d70cb77e32c41d4d565be75",
+      "size": 50394
     }
   ]
 }
