@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.5.1-ko.2.3",
+  "version": "6.5.1-ko.2.4",
   "bppVersion": "6.5.1.prod",
-  "notes": "대화 아이콘 일러스트의 위치를 수정했습니다.",
+  "notes": "F4 키로 선택한 앨범의 곡을 원하는 대로 선택할 수 있습니다.",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.3/BazaarPlusPlusKorean_v6.5.1-ko.2.3.zip",
-  "packageSha256": "9d0d50f84d69ed2f52ceabfc0f517f0139b075801f08fc85bb90ce7acfdc8782",
-  "packageSize": 16858859,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.4/BazaarPlusPlusKorean_v6.5.1-ko.2.4.zip",
+  "packageSha256": "71df6cc3c00e743cc87c5e14565b0b654d30d8b5cd4a7f85e57449fee559c8de",
+  "packageSize": 16871884,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -150,8 +150,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarCollectionBook.dll",
-      "sha256": "5cfd2c3ec946017056012b843318bd533f1009f723b07482ea45146f6a6e6e0e",
-      "size": 236544
+      "sha256": "538ff42a91616958d80111e2e1111551237b286d4f01a320973a5f853dcd9a56",
+      "size": 267264
     },
     {
       "path": "BepInEx/plugins/BazaarItemLock.dll",
@@ -175,7 +175,7 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoKeybinds.dll",
-      "sha256": "a8fd6fadefcec0054114c1b60106b5aa58f043d36adb3172046750a825dc7d60",
+      "sha256": "701485d4e9b56fe0ae570e8be19cc169a07652b55731595812316bb7989a5896",
       "size": 42496
     },
     {
@@ -185,8 +185,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "9610ea08a77563639ae081c4462b6b95ced0497503fc80bafe3687d5302c90f7",
-      "size": 214
+      "sha256": "49cd5fad45d557e582d5d21f96b0c00debedb6a1f4b634d9b24d5147ad57bcc4",
+      "size": 233
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -335,8 +335,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "9deb86842606fe2d1e44fab11a2695543cd4818b0d70cb77e32c41d4d565be75",
-      "size": 50394
+      "sha256": "7bebbca866a406b152a5fc467e5b2a2f3d717d98285572dea84683d36a6490c5",
+      "size": 51925
     }
   ]
 }
