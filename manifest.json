@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.5.1-ko.2.4",
+  "version": "6.5.1-ko.3",
   "bppVersion": "6.5.1.prod",
-  "notes": "F4 키로 선택한 앨범의 곡을 원하는 대로 선택할 수 있습니다.",
+  "notes": "유형 강조 기능에 색 지정 기능을 추가했고, 이펙트를 변경했습니다. 바플플 및 키워드 튜토리얼을 추가했습니다. 소포에 붙은 아이콘이 흔들리는 문제를 수정했습니다.",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.2.4/BazaarPlusPlusKorean_v6.5.1-ko.2.4.zip",
-  "packageSha256": "71df6cc3c00e743cc87c5e14565b0b654d30d8b5cd4a7f85e57449fee559c8de",
-  "packageSize": 16871884,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.3/BazaarPlusPlusKorean_v6.5.1-ko.3.zip",
+  "packageSha256": "75055aa6a95efd599b4b00b4b7c0f0ce88e2c8ecd2ecb99c373cf8e23bccf9fe",
+  "packageSize": 18154760,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -42,6 +42,11 @@
       "path": "BazaarPlusPlusV6/fonts/NotoSansKR-Medium.otf",
       "sha256": "b46988ef13e8bac08f3933af686eaf770972994f9b6d335be0184d60169b5431",
       "size": 4669816
+    },
+    {
+      "path": "BazaarPlusPlusV6/fonts/Pretendard-ExtraBold.ttf",
+      "sha256": "eedbd2877218242323bdff816684f7f5c325e54ae820d5b78eec9a5e5c7edef6",
+      "size": 2669648
     },
     {
       "path": "BazaarPlusPlusV6/fonts/Pretendard-SemiBold.otf",
@@ -160,8 +165,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarItemPairs.dll",
-      "sha256": "d4563aec0198e134aebe8f85d248397156aec1b2c0690b79803eb442d319a0f2",
-      "size": 123904
+      "sha256": "9f28e2ea01dfe0e1fac7c2c62d3803715a07dabcabc3c927202fa3d54e4a4f90",
+      "size": 132608
     },
     {
       "path": "BepInEx/plugins/BazaarKoFontStyle.dll",
@@ -175,8 +180,13 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoKeybinds.dll",
-      "sha256": "701485d4e9b56fe0ae570e8be19cc169a07652b55731595812316bb7989a5896",
+      "sha256": "400354bb029284e2be42913b81a965ad203630227de86f8a4dee45abcabebe36",
       "size": 42496
+    },
+    {
+      "path": "BepInEx/plugins/BazaarKoTutorial.dll",
+      "sha256": "ca005ceaa62de9d21f48484b73366f87295642a7481c63d906dc95d172b7305d",
+      "size": 140800
     },
     {
       "path": "BepInEx/plugins/BazaarKoUpdate.dll",
@@ -185,12 +195,12 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "49cd5fad45d557e582d5d21f96b0c00debedb6a1f4b634d9b24d5147ad57bcc4",
-      "size": 233
+      "sha256": "d99abc5b4feeaf486bbb236413ff249be1ebcf0811fe3596e6623d13c8ec3d7e",
+      "size": 376
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
-      "sha256": "6aa40bf7028acafdc0045995b815ed8963d98af82828339b68470d592d1b2ab0",
+      "sha256": "93be15d1e9d14f5a5ef91883cbca5f72e216ed1c13b24d0a92a3f6568a86554b",
       "size": 1809920
     },
     {
@@ -210,8 +220,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.dll",
-      "sha256": "58b49a896b11b3c092e2693e155cb6681d334a717fffcd9fe3021b74e3f3e47c",
-      "size": 6170112
+      "sha256": "115533dafc644e9d24e1b9ebf12dbfb1920a1a14f0109063b408a878949c8d55",
+      "size": 6176768
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.history-database.json",
@@ -220,7 +230,7 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.managed-manifest.txt",
-      "sha256": "e6739272d8906fd09491ffd9bb61dd1571ca4f7804dde06eed601cb4d8d9c14a",
+      "sha256": "69f96f0028b6ba90bb23dc6af51175232092d092b12f35b1cdb9dab751be72c7",
       "size": 1863
     },
     {
@@ -230,8 +240,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarQuestGuide.dll",
-      "sha256": "61c20bec4d5ec0b3170294a5083421188cd61b48f5a5e487a51f2dc22f7d6319",
-      "size": 147968
+      "sha256": "6418a5ef679d20599fbe3dab328c36f6380f7dd6558bc5065e3f449054f65e7c",
+      "size": 157184
     },
     {
       "path": "BepInEx/plugins/BazaarSpeechBubble.dll",
@@ -240,8 +250,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarTagTools.dll",
-      "sha256": "9b0623a0806eecc6535c63970015f91a0c5108abc44f8395b0f9d673da1b065e",
-      "size": 106496
+      "sha256": "1b73739398abffb10a65e843dc05138060307d3267cabe6a6cf309000f2cbe70",
+      "size": 133632
     },
     {
       "path": "BepInEx/plugins/BazaarVolumeBoost.dll",
@@ -330,13 +340,13 @@
     },
     {
       "path": "LICENSES/fonts/README.txt",
-      "sha256": "b4e2d5daa5228c1c61625f0badd0dbd2d7951488dc799939ab3d04694c19a22a",
-      "size": 784
+      "sha256": "422daa843dc43b4d65c5355feb76d766ee8084d22cc55acde2a21117b9540c07",
+      "size": 797
     },
     {
       "path": "README-KO.md",
-      "sha256": "7bebbca866a406b152a5fc467e5b2a2f3d717d98285572dea84683d36a6490c5",
-      "size": 51925
+      "sha256": "c77e5a9498be82779febc2a63baa46c386112f0f31dd020e5046d16329a33b77",
+      "size": 55343
     }
   ]
 }
