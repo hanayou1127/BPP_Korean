@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.5.1-ko.3",
+  "version": "6.5.1-ko.4",
   "bppVersion": "6.5.1.prod",
-  "notes": "유형 강조 기능에 색 지정 기능을 추가했고, 이펙트를 변경했습니다. 바플플 및 키워드 튜토리얼을 추가했습니다. 소포에 붙은 아이콘이 흔들리는 문제를 수정했습니다.",
+  "notes": "스킬을 주는 NPC에 `키를 누르면 해당 NPC가 주는 스킬 리스트가 나옵니다.",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.3/BazaarPlusPlusKorean_v6.5.1-ko.3.zip",
-  "packageSha256": "75055aa6a95efd599b4b00b4b7c0f0ce88e2c8ecd2ecb99c373cf8e23bccf9fe",
-  "packageSize": 18154760,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.5.1-ko.4/BazaarPlusPlusKorean_v6.5.1-ko.4.zip",
+  "packageSha256": "4092a21a5c7832755b5b6857854209b39a8b729040cae52c3f74d9db8060a37f",
+  "packageSize": 18166722,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -165,8 +165,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarItemPairs.dll",
-      "sha256": "9f28e2ea01dfe0e1fac7c2c62d3803715a07dabcabc3c927202fa3d54e4a4f90",
-      "size": 132608
+      "sha256": "1cb5a0f4beb4489364e57ad7ba4c86e76cac4415089b45021a3dbcb1412b321c",
+      "size": 158720
     },
     {
       "path": "BepInEx/plugins/BazaarKoFontStyle.dll",
@@ -195,8 +195,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "d99abc5b4feeaf486bbb236413ff249be1ebcf0811fe3596e6623d13c8ec3d7e",
-      "size": 376
+      "sha256": "928a1df2d6ac7d0c8dbb38c186b51999c90faa7684fbbf5b50b18dfc2772d982",
+      "size": 246
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -240,7 +240,7 @@
     },
     {
       "path": "BepInEx/plugins/BazaarQuestGuide.dll",
-      "sha256": "6418a5ef679d20599fbe3dab328c36f6380f7dd6558bc5065e3f449054f65e7c",
+      "sha256": "643da738d1b4bd9808fe44ecfb9e28c8f11bfc206321f84fd13b46a621cb8b46",
       "size": 157184
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "c77e5a9498be82779febc2a63baa46c386112f0f31dd020e5046d16329a33b77",
-      "size": 55343
+      "sha256": "fdf9f50fb7e5c9edee6f453d41f0a9ee703430e2f0407c58f8bb69e15f9ad097",
+      "size": 56669
     }
   ]
 }
