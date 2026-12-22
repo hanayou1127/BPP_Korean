@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.6.0-ko.1",
+  "version": "6.6.0-ko.2",
   "bppVersion": "6.6.0.prod",
-  "notes": "공식 바플플 6.6.0 업데이트 반영",
+  "notes": "업데이트 대응 다수 패치, 새로운 대사 자막 추가",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.0-ko.1/BazaarPlusPlusKorean_v6.6.0-ko.1.zip",
-  "packageSha256": "84e58222461a3a073b51958824a7c7d1adf08db00e18de0cc76b07de79a2e878",
-  "packageSize": 18239874,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.0-ko.2/BazaarPlusPlusKorean_v6.6.0-ko.2.zip",
+  "packageSha256": "c45371d4a86f9a705c531826822836b2df6495281dcbf7ea4275729d4a8d0858",
+  "packageSize": 18312128,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -55,8 +55,8 @@
     },
     {
       "path": "BazaarPlusPlusV6/voice-lines.json",
-      "sha256": "a08ee09ca68f7a30e4a9dc8604169b5cd75c8393be11b310a9aadbd73a35e9f5",
-      "size": 1319003
+      "sha256": "bff8b9e013c6293e5d91f0672da27c950cdefb7198d0beec64b2425b200c1bd4",
+      "size": 1419147
     },
     {
       "path": "BepInEx/core/0Harmony.dll",
@@ -155,8 +155,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarCollectionBook.dll",
-      "sha256": "96016a336a3385f3d2f612f55effd8c6fc6644a8d68f271e714b1d7ed8fa285c",
-      "size": 268800
+      "sha256": "d5b82def9fef0e71dcdc0aa525ca9aebb3582fbaf5c5716df4f827f90430470f",
+      "size": 270336
     },
     {
       "path": "BepInEx/plugins/BazaarCryptoAlert.dll",
@@ -170,7 +170,7 @@
     },
     {
       "path": "BepInEx/plugins/BazaarItemPairs.dll",
-      "sha256": "1cb5a0f4beb4489364e57ad7ba4c86e76cac4415089b45021a3dbcb1412b321c",
+      "sha256": "36ffca89f0dea23fc286fa4fa0631cc5e192fe7de6dccf022f5727dda1eb1cc9",
       "size": 158720
     },
     {
@@ -180,8 +180,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoGameText.dll",
-      "sha256": "80826d151ec50e816d5ab6df2c4d01ce895f4c986828f706e8ff166184bb0ea4",
-      "size": 72704
+      "sha256": "4888a0414616cceb733154fb2cfa6b38a0398be321247b2244dabf313edae98e",
+      "size": 76800
     },
     {
       "path": "BepInEx/plugins/BazaarKoKeybinds.dll",
@@ -200,8 +200,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "29fc7c41d86b1478f059f38b32341425a804a8e1e03136baeaf2f37abef29e19",
-      "size": 192
+      "sha256": "b2c953fd1a3beb3227dbe02fb3f350d7784c9eb9dcb5f21473b83ec066f156b9",
+      "size": 215
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -225,8 +225,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.dll",
-      "sha256": "865becf04e9fbf7ac997a6dfd2705758744596e1ea87252b2dfa5eab333191be",
-      "size": 6188544
+      "sha256": "819ee5c86f90603587d5c15434c978e510fc1235eb992c6cd3ba2121b335ca82",
+      "size": 6288384
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.history-database.json",
@@ -235,7 +235,7 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.managed-manifest.txt",
-      "sha256": "bfe277d4529085423d6b3c9598c5f71a98268f21ba3e4c8551aaf6de7eff2d1e",
+      "sha256": "6cd614258dae99c0e6366f403dcfa3ade19aaad42e6803a821cccd07c940aa1f",
       "size": 1863
     },
     {
@@ -245,8 +245,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarQuestGuide.dll",
-      "sha256": "e7b72e2e48607d58f71ebf3ab317c133eea71cecda71f22906aeafa39792030a",
-      "size": 163328
+      "sha256": "48666a73e86b1c13e6a973bf5e170b05d4b5eb1a2afdb8090891e1affffeb1c7",
+      "size": 162816
     },
     {
       "path": "BepInEx/plugins/BazaarSpeechBubble.dll",
@@ -260,8 +260,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarVolumeBoost.dll",
-      "sha256": "275590a3aa45c97746eb94fe0c303daae31cb56d07b4a265558df009c404bf89",
-      "size": 28160
+      "sha256": "97aa277a0ea4eacae3b2b07c10557fa1ed208cabe4e6ca6a6c0a090a01b9cb10",
+      "size": 18944
     },
     {
       "path": "BepInEx/plugins/Microsoft.Data.Sqlite.dll",
@@ -350,8 +350,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "c11245c11a1aafa6fea98109b1db766bbee19cc17fa7c2b42f7e48fedc1c1a1d",
-      "size": 59577
+      "sha256": "f36e7297c9eee3781949d1b1287d8c08ff548c12724b3780bed2fbd007359a25",
+      "size": 59611
     }
   ]
 }
