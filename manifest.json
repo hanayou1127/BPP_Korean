@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.6.0-ko.3",
-  "bppVersion": "6.6.0.prod",
-  "notes": "업데이트 후 스킨 도감이 작동하지 않는 버그 수정 / 업데이트 후 볼륨 증폭 기능이 설정 창에서 다른 항목과 겹치는 버그 수정 / 같이 쓰는 아이템, 퀘스트 안내를 바뀐 게임 툴팁 구조에 맞춤 / 음성 자막: 새 대사 389줄 추가 (일부만 검수해서 이상한 번역 있으면 제보해주세요.) / 게임 기록 보드에서 인챈트와 숫자가 겹쳐 보이는 버그 수정 / 게임 기록에서 고스트가 사라진 버그 수정 / 도감에서 검색할 때 단축키가 함께 눌리던 버그 수정 / 말하던 PvP 상대의 작은 초상화가 독사로 나오던 버그 수정 / [새 기능] 현실 시계 보기 기능 추가: 게임 화면에 지금 시각을 표시합니다. 바플플 옵션 탭에서 켭니다. / [새 기능] 작은 초상화 크기 조절: F6 말풍선 탭에서 0.5~2.5배로 조절합니다. (대사 진행 중인데 넘어갈 때 나오는 아이콘)",
+  "version": "6.6.1-ko.1",
+  "bppVersion": "6.6.1.prod",
+  "notes": "6.6.1 대응 업데이트",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.0-ko.3/BazaarPlusPlusKorean_v6.6.0-ko.3.zip",
-  "packageSha256": "551e4f037a84d40ff53bf829f6d766c0d54734303054d928403400f313c4d085",
-  "packageSize": 18345098,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.1-ko.1/BazaarPlusPlusKorean_v6.6.1-ko.1.zip",
+  "packageSha256": "0f3c083b3fe392e9d6bbeece809a1295ae1c424860580f745f797b480a2a8f10",
+  "packageSize": 18431099,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -175,8 +175,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoBppFixes.dll",
-      "sha256": "6f733c4cc12f9bdcadab6c86b3205884ccaa46c3637b01629369427e7986f0fe",
-      "size": 11776
+      "sha256": "b4a75e4dff187d63c95876ba8151aa5beddabfba6dbd8e1691ed52e7b717ef3a",
+      "size": 16896
     },
     {
       "path": "BepInEx/plugins/BazaarKoClock.dll",
@@ -195,7 +195,7 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoKeybinds.dll",
-      "sha256": "16b7f3433940cdedb49b2f314666b3e66489ee3a996a54e948643772d116fe36",
+      "sha256": "fd6724dd1d12d87f60dc26e4972ddfe2e3ddd94022a399776e06287477b1a5a7",
       "size": 43008
     },
     {
@@ -210,13 +210,13 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "7a5f7faa618f4ea82472cfc51081238a31e6bf39ab90ec02e5517ce7310bdea8",
-      "size": 1104
+      "sha256": "59d2b0a6a80a61b744eec084c7d848fe3bb8ae08683f2c7772a71641337cfaaa",
+      "size": 175
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
-      "sha256": "90df1029a70632cfebc4a5127b6e678072896ddcc72894509a50302884ca26c8",
-      "size": 1833472
+      "sha256": "9c2c4fc2cf7be5c37a7d635262d8bc55ee3179dd5fd608742026a1290ffca191",
+      "size": 2175488
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.KoreanSlider.dll",
@@ -225,18 +225,18 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.ModApi.dll",
-      "sha256": "a06ccf8cb9417aea064436c3b360a00d519dd89f92144f011df2926d9817eaa9",
+      "sha256": "8c9d1bc4f08f6ee78b35f51e3604cb0c107c39000dd63f46e8fec463a1a0a3e7",
       "size": 119296
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Storage.dll",
-      "sha256": "744b1404a28d0e690d70524647afa6677847ee311a448cb0fc8793cb2711808b",
+      "sha256": "2ebe54074fd5dbb6e80b5e232f65e22ebe2dbde641720412d00d466735cd269c",
       "size": 204800
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.dll",
-      "sha256": "819ee5c86f90603587d5c15434c978e510fc1235eb992c6cd3ba2121b335ca82",
-      "size": 6288384
+      "sha256": "882d9d626fa1b02f947c2aecbf749ad863dc4b1f192c7188b295e3e1861ff834",
+      "size": 6202368
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.history-database.json",
@@ -245,12 +245,12 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.managed-manifest.txt",
-      "sha256": "6cd614258dae99c0e6366f403dcfa3ade19aaad42e6803a821cccd07c940aa1f",
+      "sha256": "5e25f35bda914cd362e1e91c7fee67f4dd804724242a67043a398d7ec2a7b867",
       "size": 1863
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.version",
-      "sha256": "4a0238b96b118be204299f9bdb1e17a279290a9dd745222d63bbd5732d9217da",
+      "sha256": "e450ea552797cf0b97d11aeaad1ed1807191dd6124136e56297125dc623c6f67",
       "size": 12
     },
     {
@@ -360,8 +360,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "7488a86a41c528c967a1b94f2b848847fd8d3191dcae3889d86ddb2dae38771e",
-      "size": 60713
+      "sha256": "2a4da37e754244520219c53659f5e58060e5026a72dfc58ce4210d5a2d7e3542",
+      "size": 61639
     }
   ]
 }
