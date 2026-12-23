@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.6.7-ko.1",
+  "version": "6.6.7-ko.2",
   "bppVersion": "6.6.7.prod",
-  "notes": "리플레이 체력바 버그를 수정했습니다. / 이제 폰트 설정 시 미리보기를 볼 수 있습니다.",
+  "notes": "폰트 설정 창 옆에 예시 아이템 설명창이 뜹니다.",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.7-ko.1/BazaarPlusPlusKorean_v6.6.7-ko.1.zip",
-  "packageSha256": "d30c77e61d5046153b99be04ae089a99d71627c57317a31372075dbbdbe14cde",
-  "packageSize": 18435843,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.7-ko.2/BazaarPlusPlusKorean_v6.6.7-ko.2.zip",
+  "packageSha256": "223f66c8f1d134a61fb2fb5a4caf94cc3b2b92e60d4e06e47b75c7b21970a05b",
+  "packageSize": 18440127,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -185,8 +185,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoFontStyle.dll",
-      "sha256": "f5edd0b64a5dc4bb62d166ffd225e9cd270de382b1ad2f7e42520105ad24dfb4",
-      "size": 74752
+      "sha256": "6a08a8c74cdbc2a0516273477dd8f76c8f0091c9f342ed663867da47f922481f",
+      "size": 83456
     },
     {
       "path": "BepInEx/plugins/BazaarKoGameText.dll",
@@ -210,8 +210,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "8805ac301ec39d2e27f2141ac42591d864202d323189bafae3ee6e2d1ccd1c00",
-      "size": 266
+      "sha256": "b949a22ebfe8a56978bdf7843d26aba7c8f0b35da4d9ff59ed4a73f58a3b52dd",
+      "size": 215
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -360,8 +360,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "da1913b0d756520cab52e34b378ae9c0507f9aab351b31ca09f59f6ec2d6acb4",
-      "size": 62104
+      "sha256": "9f3039d7204e46f209085b3728e330236008b8d11a1653f633287dac48e625e5",
+      "size": 62544
     }
   ]
 }
