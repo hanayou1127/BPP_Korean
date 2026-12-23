@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.6.1-ko.1",
-  "bppVersion": "6.6.1.prod",
-  "notes": "6.6.1 대응 업데이트",
+  "version": "6.6.7-ko.1",
+  "bppVersion": "6.6.7.prod",
+  "notes": "리플레이 체력바 버그를 수정했습니다. / 이제 폰트 설정 시 미리보기를 볼 수 있습니다.",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.1-ko.1/BazaarPlusPlusKorean_v6.6.1-ko.1.zip",
-  "packageSha256": "0f3c083b3fe392e9d6bbeece809a1295ae1c424860580f745f797b480a2a8f10",
-  "packageSize": 18431099,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.6.7-ko.1/BazaarPlusPlusKorean_v6.6.7-ko.1.zip",
+  "packageSha256": "d30c77e61d5046153b99be04ae089a99d71627c57317a31372075dbbdbe14cde",
+  "packageSize": 18435843,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -175,8 +175,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoBppFixes.dll",
-      "sha256": "b4a75e4dff187d63c95876ba8151aa5beddabfba6dbd8e1691ed52e7b717ef3a",
-      "size": 16896
+      "sha256": "25bfc298adcfd8e0ab1f11ef568196490fa2b061eada690814e3f2ce617849d0",
+      "size": 17920
     },
     {
       "path": "BepInEx/plugins/BazaarKoClock.dll",
@@ -185,8 +185,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoFontStyle.dll",
-      "sha256": "be81924a752b3340903576032b92558120ceb0f1b2ffc6e150b14d311cc3dfe7",
-      "size": 70144
+      "sha256": "f5edd0b64a5dc4bb62d166ffd225e9cd270de382b1ad2f7e42520105ad24dfb4",
+      "size": 74752
     },
     {
       "path": "BepInEx/plugins/BazaarKoGameText.dll",
@@ -210,13 +210,13 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "59d2b0a6a80a61b744eec084c7d848fe3bb8ae08683f2c7772a71641337cfaaa",
-      "size": 175
+      "sha256": "8805ac301ec39d2e27f2141ac42591d864202d323189bafae3ee6e2d1ccd1c00",
+      "size": 266
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
-      "sha256": "9c2c4fc2cf7be5c37a7d635262d8bc55ee3179dd5fd608742026a1290ffca191",
-      "size": 2175488
+      "sha256": "f1db26e7db7fe75b96b4c09c50782b41482a4f5498b3aef7efe7c9265ebc420c",
+      "size": 2178048
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.KoreanSlider.dll",
@@ -225,18 +225,18 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.ModApi.dll",
-      "sha256": "8c9d1bc4f08f6ee78b35f51e3604cb0c107c39000dd63f46e8fec463a1a0a3e7",
+      "sha256": "328cad90268af10f701f4e5d18bb2643a1efeb38e591ff0ba5bcf6a4c198fa98",
       "size": 119296
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Storage.dll",
-      "sha256": "2ebe54074fd5dbb6e80b5e232f65e22ebe2dbde641720412d00d466735cd269c",
-      "size": 204800
+      "sha256": "14ecf096015e569e3661f7658132507c223fa6b3730f793575d1bea5e1cc60a0",
+      "size": 205312
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.dll",
-      "sha256": "882d9d626fa1b02f947c2aecbf749ad863dc4b1f192c7188b295e3e1861ff834",
-      "size": 6202368
+      "sha256": "44f3923aa006dd4f1484f9b036cdd83072744722cde6758038654c44d6c5a849",
+      "size": 6202880
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.history-database.json",
@@ -245,12 +245,12 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.managed-manifest.txt",
-      "sha256": "5e25f35bda914cd362e1e91c7fee67f4dd804724242a67043a398d7ec2a7b867",
+      "sha256": "7a4256bd6c9d944160052e2b10cb2d054e0e27e71f1911fa37d827e2f1fb0d9b",
       "size": 1863
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.version",
-      "sha256": "e450ea552797cf0b97d11aeaad1ed1807191dd6124136e56297125dc623c6f67",
+      "sha256": "dc5a0b0a4a3e11aca830504b6b3fad4f20e0f72e3574917a16db331f6c9e2407",
       "size": 12
     },
     {
@@ -360,8 +360,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "2a4da37e754244520219c53659f5e58060e5026a72dfc58ce4210d5a2d7e3542",
-      "size": 61639
+      "sha256": "da1913b0d756520cab52e34b378ae9c0507f9aab351b31ca09f59f6ec2d6acb4",
+      "size": 62104
     }
   ]
 }
