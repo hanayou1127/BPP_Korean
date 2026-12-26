@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.8.2-ko.1",
+  "version": "6.8.2-ko.2",
   "bppVersion": "6.8.2.prod",
-  "notes": "6.8.2 대응 업데이트",
+  "notes": "번역 개선 기능이 추가됐습니다. (옵션에서 토글 가능) / 바플플 옵션 위에 1초 이상 마우스를 올려두면 해당 기능의 상세 설명을 볼 수 있습니다.",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.8.2-ko.1/BazaarPlusPlusKorean_v6.8.2-ko.1.zip",
-  "packageSha256": "34092069414fa367ff53be0659237361441f216d05de206b230e4c741cf2a5d0",
-  "packageSize": 18637760,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.8.2-ko.2/BazaarPlusPlusKorean_v6.8.2-ko.2.zip",
+  "packageSha256": "db33b1f31ef273b8c47bf4ffd0914bdede297be78b77f7f7862b74f155d11d12",
+  "packageSize": 18732470,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -190,17 +190,17 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoGameText.dll",
-      "sha256": "e9232dc32c81258aef860c21d683626da7ca71d7e45f9555bab0e202dab260b7",
-      "size": 77824
+      "sha256": "ec3c1feb26f89faf31afb2c554049a047104b8af7284abb4972f41bb9947bbdc",
+      "size": 385024
     },
     {
       "path": "BepInEx/plugins/BazaarKoKeybinds.dll",
-      "sha256": "fd6724dd1d12d87f60dc26e4972ddfe2e3ddd94022a399776e06287477b1a5a7",
-      "size": 43008
+      "sha256": "02d2597dd62acfc0bc9424c0e333b6303ef24fe74f5de33389d8957bcd15d696",
+      "size": 97280
     },
     {
       "path": "BepInEx/plugins/BazaarKoTutorial.dll",
-      "sha256": "f87532d52811300779157d9d9d394022d7c5d01dd792f0ff7e0a0495c155b4be",
+      "sha256": "741714352cfd929362378b7baf87593666eff174a0e336d5c73bbf03df26cee6",
       "size": 142336
     },
     {
@@ -210,8 +210,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "3161d48bdf77feeb895df7a7e1a8488b5ce8d026ebd5e893d2a5c4531fc5090f",
-      "size": 175
+      "sha256": "28ba1bcb81cf37b39f6f89dd0a608e09cecd308680e2db387ce023f3afe40f8e",
+      "size": 341
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -360,8 +360,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "ded597fb00096eea3ea0614a582e803a00f0f1dbd51081dad6d4b89bd50e53a5",
-      "size": 62703
+      "sha256": "5f01709b302563fe90bd4229fd8860e9b2a5e7d91dc02f45e194332c7ecc8863",
+      "size": 63451
     }
   ]
 }
