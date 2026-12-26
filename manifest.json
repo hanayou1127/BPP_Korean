@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.8.2-ko.3",
+  "version": "6.8.2-ko.4",
   "bppVersion": "6.8.2.prod",
-  "notes": "번역 개선 기능이 추가됐습니다. (옵션에서 토글 가능) / 바플플 옵션 위에 1초 이상 마우스를 올려두면 해당 기능의 상세 설명을 볼 수 있습니다.",
+  "notes": "한글 폰트 깨짐 버그 수정",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.8.2-ko.3/BazaarPlusPlusKorean_v6.8.2-ko.3.zip",
-  "packageSha256": "4b99cfda15b58458bd296cdaa8bc9d4e2902499326bbf7aff9f1d5fb9c3391f8",
-  "packageSize": 18736431,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.8.2-ko.4/BazaarPlusPlusKorean_v6.8.2-ko.4.zip",
+  "packageSha256": "05033913d8330b9d88eccb8017b5d136be21c250305b6644406ea6ec6ba1d9d6",
+  "packageSize": 18736756,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -190,8 +190,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoGameText.dll",
-      "sha256": "33677aaaaba487cff39c00a0cd571e62a3633462e995ba3e9cdeca2eabb31a27",
-      "size": 402944
+      "sha256": "b6337389b80025a520141599efcef0fb0a51a2b57aae1dc5d23e72a8759cf7a5",
+      "size": 403968
     },
     {
       "path": "BepInEx/plugins/BazaarKoKeybinds.dll",
@@ -210,8 +210,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "cdb5fbe2d8016e88cbe2ff22e317b494819051e24a5760a0614a6df350c5fd04",
-      "size": 341
+      "sha256": "dd99dc0fa30832a44f5c03b6a5add22f48598f68399a3c24ce3a5fd4d80f8a8d",
+      "size": 184
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -360,8 +360,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "786ae2542321c4a477b3a5013fc0c08ad1be1e1d7b2d6979a98e89d10cabe826",
-      "size": 63456
+      "sha256": "ff44aec7e80483e56a147c0f96123a9661ee9d10e1b833e50a8a4d8972025def",
+      "size": 63614
     }
   ]
 }
