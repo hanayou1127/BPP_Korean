@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.8.2-ko.4",
+  "version": "6.8.2-ko.5",
   "bppVersion": "6.8.2.prod",
-  "notes": "한글 폰트 깨짐 버그 수정",
+  "notes": "폰트 관련 문제 수정",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.8.2-ko.4/BazaarPlusPlusKorean_v6.8.2-ko.4.zip",
-  "packageSha256": "05033913d8330b9d88eccb8017b5d136be21c250305b6644406ea6ec6ba1d9d6",
-  "packageSize": 18736756,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.8.2-ko.5/BazaarPlusPlusKorean_v6.8.2-ko.5.zip",
+  "packageSha256": "6dc9ca413b3a619c1cd5f4e0b7acab67cf5925b18bba5c69d77a696dbd1e6179",
+  "packageSize": 18737082,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -210,8 +210,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "dd99dc0fa30832a44f5c03b6a5add22f48598f68399a3c24ce3a5fd4d80f8a8d",
-      "size": 184
+      "sha256": "7d11bccb736d96ff985cfd5571d4c560ed870553fb9783d4a1f5a3d7418fa295",
+      "size": 177
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -235,8 +235,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.dll",
-      "sha256": "ba648e4ef262a4f751ac0d38a93db203a237124236d0a130965a524d6477af7f",
-      "size": 6668800
+      "sha256": "75bae7a9255b619e55f807f8d918387902272281da9e88433d3acb04bc79a6ff",
+      "size": 6669312
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.history-database.json",
@@ -245,7 +245,7 @@
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.managed-manifest.txt",
-      "sha256": "b1700b3fe0a6bc8dd7a255f4eb18f1da0ecf82dde1e3dbfb490877b181a6c71a",
+      "sha256": "2a16eb7cdfdb8fc4cc90dcc214a9be513681c9ca27bac36a771bc3a517fefced",
       "size": 1863
     },
     {
@@ -360,8 +360,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "ff44aec7e80483e56a147c0f96123a9661ee9d10e1b833e50a8a4d8972025def",
-      "size": 63614
+      "sha256": "cff41c3853ff516867e73c904d093d746695b26e35703c6c82634ac623b90a95",
+      "size": 63767
     }
   ]
 }
