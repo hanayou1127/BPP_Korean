@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "6.9.0-ko.1",
+  "version": "6.9.0-ko.2",
   "bppVersion": "6.9.0.prod",
-  "notes": "6.9.0 대응 업데이트",
+  "notes": "빈칸 부족 알림 등 저절로 뜨는 창에 패드 지원 추가",
   "gameVersions": [],
-  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.9.0-ko.1/BazaarPlusPlusKorean_v6.9.0-ko.1.zip",
-  "packageSha256": "937e4fcf4b647731fdf6339d91e5180e8c4a8d67279681a86817d8927d66d9d4",
-  "packageSize": 18868821,
+  "packageUrl": "https://github.com/hanayou1127/BPP_Korean/releases/download/v6.9.0-ko.2/BazaarPlusPlusKorean_v6.9.0-ko.2.zip",
+  "packageSha256": "fbe7fee99f5cc00fa68859a6d426895bfbb0aadf28d5502ebf64a1034e47c677",
+  "packageSize": 18876968,
   "files": [
     {
       "path": "BazaarPlusPlusV6/fonts/DNFForgedBlade-Medium.otf",
@@ -200,23 +200,23 @@
     },
     {
       "path": "BepInEx/plugins/BazaarKoSpaceGuard.dll",
-      "sha256": "36568df9a33465b729136cef730ded678b4a57994c1ed2145d3ee79a95a7e2b9",
-      "size": 55808
+      "sha256": "559af78e260c5e745ead4e2745d4c0ed9d847e86207aab8fb3c0aa0f2f758ee3",
+      "size": 59392
     },
     {
       "path": "BepInEx/plugins/BazaarKoTutorial.dll",
-      "sha256": "8dcba271a2158111a603b866ffa1e0da09c2ee7c0f753f3a9407deef85f0087a",
-      "size": 143360
+      "sha256": "e87336e12ee43ded1a43408f193285c070701ead08bc8143c84d1812bd994140",
+      "size": 147456
     },
     {
       "path": "BepInEx/plugins/BazaarKoUpdate.dll",
-      "sha256": "d60a8f99fbced0b2bb0acba9b45444425abdb73acc2198301bc9b854cdb34de6",
-      "size": 69632
+      "sha256": "941ad7867166fdcc70d7a0d47e46170837db0b029f6dc122f5f449f882d6c164",
+      "size": 73216
     },
     {
       "path": "BepInEx/plugins/BazaarKorean.whatsnew.txt",
-      "sha256": "dc84b0ff695314b99293ade90c3768bb948ea152ad6015fa2c610e8c8e637386",
-      "size": 175
+      "sha256": "d16e699d756a87d4eb341d337d3c4a2bf7f1d97127e1493369107196d637c272",
+      "size": 219
     },
     {
       "path": "BepInEx/plugins/BazaarPlusPlus.Core.dll",
@@ -270,8 +270,8 @@
     },
     {
       "path": "BepInEx/plugins/BazaarTagTools.dll",
-      "sha256": "c90a670a9a71d3b87ac7d9cc34c03642d4f9fa049c904d745ca409e27fcebbff",
-      "size": 136704
+      "sha256": "9e7a883dfcc36d91403080e5f274d5415da91f356cecad7e6f11f3727014f6b2",
+      "size": 140288
     },
     {
       "path": "BepInEx/plugins/BazaarVolumeBoost.dll",
@@ -365,8 +365,8 @@
     },
     {
       "path": "README-KO.md",
-      "sha256": "8203be12359b91048785a054a0c1a3d4babf04789ef6690b26a07e345467e4ba",
-      "size": 65691
+      "sha256": "b79006b517df83b1793324850c721f03a28be67fd5519e8211cf7468f03b3794",
+      "size": 66619
     }
   ]
 }
